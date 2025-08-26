@@ -1,0 +1,4 @@
+# requirements.txt
+# (no external libraries needed yet, but if we add matplotlib for graphs later:)
+matplotlib
+

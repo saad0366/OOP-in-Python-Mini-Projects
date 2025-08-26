@@ -1,0 +1,26 @@
+[
+    {
+        "amount": 2000.0,
+        "category": "bill",
+        "description": "paid to hotel",
+        "t_type": "expense"
+    },
+    {
+        "amount": 2000.0,
+        "category": "bill",
+        "description": "dinner at hotel",
+        "t_type": "expense"
+    },
+    {
+        "amount": 2000.0,
+        "category": "bills",
+        "description": "paid to hotel",
+        "t_type": "expense"
+    },
+    {
+        "amount": 20000.0,
+        "category": "salary",
+        "description": "job",
+        "t_type": "income"
+    }
+]
